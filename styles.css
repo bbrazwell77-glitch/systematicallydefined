@@ -1,0 +1,37 @@
+@font-face{font-family:Oswald;src:url('assets/fonts/oswald-bold.woff') format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:Caveat;src:url('assets/fonts/caveat-bold.woff') format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:Poppins;src:url('assets/fonts/poppins-regular.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:Poppins;src:url('assets/fonts/poppins-bold.woff') format('woff');font-weight:700;font-display:swap}
+:root{--paper:#f7f5f0;--ink:#101010;--red:#c91424;--muted:#57534f;--line:#c7c2ba}
+*{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.65 Poppins,Arial,sans-serif}
+[hidden]{display:none!important}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+.skip{position:absolute;top:-100px;left:1rem;background:var(--ink);color:white;padding:.7rem 1rem;z-index:10}.skip:focus{top:1rem}
+.site-header{display:flex;justify-content:space-between;align-items:center;max-width:1600px;margin:auto;padding:1.2rem clamp(1.25rem,4.5vw,5rem);gap:1rem}
+.wordmark{font-family:Georgia,'Times New Roman',serif;font-weight:bold;letter-spacing:-.055em;font-size:clamp(1.5rem,3vw,2.8rem);line-height:1;text-decoration:none}.wordmark em{font-weight:bold}
+nav{display:flex;gap:clamp(1rem,3vw,3rem);align-items:center}nav a{font-size:.95rem;text-decoration:none;font-weight:700}nav a:hover,.text-link:hover{text-decoration:underline;text-underline-offset:.3em}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);max-width:1600px;margin:auto;align-items:stretch;min-height:min(690px,78vh);overflow:hidden}
+.hero-copy{padding:clamp(1.5rem,3.3vw,3.5rem) clamp(1.25rem,4.5vw,5rem) clamp(2.4rem,5vw,5rem);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;z-index:1}
+h1{font:700 clamp(3.15rem,6.05vw,6.8rem)/1.06 Oswald,Impact,'Arial Narrow',sans-serif;letter-spacing:-.035em;margin:0;max-width:100%}
+.hand{font:700 clamp(3.05rem,5.4vw,6.3rem)/.95 Caveat,'Brush Script MT',cursive;letter-spacing:-.035em;color:var(--red);margin:.1em 0 .34em;position:relative;transform:rotate(-3deg);width:max-content;max-width:100%;padding-bottom:.12em}
+.hand span{display:block;width:96%;height:.08em;background:var(--red);position:absolute;bottom:0;left:1%;transform:rotate(-3deg);border-radius:100% 45% 60% 20%}
+.lead{font-size:clamp(1.35rem,2.55vw,2.45rem);font-weight:700;line-height:1.27;letter-spacing:-.035em;margin:.2rem 0 1rem;max-width:25ch}
+.intro{max-width:56ch;color:var(--muted);font-size:clamp(.87rem,1.1vw,1.03rem);margin:0 0 1.5rem;line-height:1.65}
+.button{background:var(--ink);color:white;display:inline-flex;align-items:center;justify-content:center;gap:1.1rem;padding:1rem 1.3rem;border:2px solid var(--ink);text-decoration:none;font:700 .94rem/1.35 Poppins,Arial,sans-serif;cursor:pointer;transition:background .15s,color .15s}.button:hover{background:var(--red);border-color:var(--red)}
+.small{font-size:.77rem;color:var(--muted);margin:.75rem 0 0}
+.hero-visual{min-height:100%;position:relative;overflow:hidden;align-self:stretch}.hero-visual img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 31%}
+.manifesto{background:var(--ink);color:white;text-align:center;font-weight:700;font-size:clamp(.95rem,2vw,1.65rem);padding:.8rem 1.25rem;letter-spacing:.03em}
+.section{max-width:1200px;margin:auto;padding:clamp(3rem,8vw,7rem) clamp(1.25rem,4.5vw,5rem)}
+.kicker{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--red);margin:0 0 1rem}
+h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2rem,4.3vw,3.6rem);line-height:1.12;letter-spacing:-.04em;margin:0 0 2rem}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin:2.8rem 0 2rem}.three article{border-top:1px solid var(--ink);padding-top:1rem}
+h3{font:700 2.1rem/1.2 Oswald,Impact,sans-serif;margin:.6rem 0}.three p{margin:.5rem 0;color:var(--muted);font-size:.94rem}
+.text-link{font-weight:700;text-underline-offset:.25em}.pledge{padding:clamp(2rem,5vw,4.5rem);background:#ebe6dd;text-align:center}.pledge h2{max-width:22ch;margin:0 auto 1rem}.pledge p{margin:0}
+footer{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:2rem clamp(1.25rem,4.5vw,5rem);border-top:1px solid var(--line)}footer .wordmark{font-size:1.6rem}footer p{font-size:.75rem;color:var(--muted);margin:0}
+.subpage{max-width:870px;margin:auto;padding:3rem clamp(1.25rem,4.5vw,3rem) 5rem}.subpage h1{font-size:clamp(2.7rem,6vw,5.4rem);margin:0 0 1.3rem}.subpage h2{margin-top:2.5rem;font-size:2rem}
+.checklist{list-style:none;padding:0;margin:0}.checklist li{padding:.85rem 0;border-bottom:1px solid var(--line)}.checklist label{display:flex;align-items:flex-start;gap:.7rem;cursor:pointer}.checklist input{width:1.2rem;height:1.2rem;accent-color:var(--red);flex-shrink:0;margin-top:.28rem}.checklist input:checked + span{text-decoration:line-through;color:var(--muted)}
+.progress{border:1px solid var(--line);padding:1rem;margin:2rem 0}progress{width:100%;accent-color:var(--red);height:.75rem}.actions{display:flex;flex-wrap:wrap;gap:1rem;margin:2rem 0}
+@media(max-width:760px){.site-header{align-items:flex-start;flex-wrap:wrap;padding-block:1.2rem}nav{width:100%;gap:1.6rem}.hero{grid-template-columns:1fr;min-height:0}.hero-copy{padding-top:1.2rem;padding-bottom:1.8rem}h1{font-size:clamp(3.1rem,12vw,5.6rem)}.hand{font-size:clamp(3.1rem,11vw,5rem)}.hero-visual{height:clamp(270px,92vw,530px);margin-top:0}.hero-visual img{object-position:center 29%}.desktop{display:none}.three{grid-template-columns:1fr;gap:1.5rem}footer{flex-direction:column;align-items:flex-start}}
+@media(max-width:350px){h1{font-size:2.65rem}.hand{font-size:2.85rem}.wordmark{font-size:1.4rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+@media print{body{background:white;color:black;font-size:11pt}.site-header nav,.actions,footer,.skip{display:none}.site-header{padding:.4rem 0}.subpage{padding:0;max-width:none}.subpage h1{font-size:32pt}.subpage h2{font-size:18pt;break-after:avoid}.checklist li{break-inside:avoid}.progress{display:none}}
