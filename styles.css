@@ -8,7 +8,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.65 Poppin
 [hidden]{display:none!important}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:5px}
 .skip{position:absolute;top:-100px;left:1rem;background:var(--ink);color:white;padding:.7rem 1rem;z-index:10}.skip:focus{top:1rem}
 .site-header{display:flex;justify-content:space-between;align-items:center;max-width:1600px;margin:auto;padding:1.2rem clamp(1.25rem,4.5vw,5rem);gap:1rem}
-.wordmark{font-family:Georgia,'Times New Roman',serif;font-weight:bold;letter-spacing:-.055em;font-size:clamp(1.5rem,3vw,2.8rem);line-height:1;text-decoration:none}.wordmark em{font-weight:bold}
+.wordmark{display:inline-block;font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-style:normal;letter-spacing:-.055em;font-size:clamp(1.5rem,3vw,2.8rem);line-height:.94;text-decoration:none;color:var(--ink);white-space:nowrap;padding-block:.03em .06em}.wordmark em{display:block;font-weight:bold;font-style:italic;color:#48677D;line-height:.88;margin-top:-.025em;letter-spacing:-.06em}
 nav{display:flex;gap:clamp(1rem,3vw,3rem);align-items:center}nav a{font-size:.95rem;text-decoration:none;font-weight:700}nav a:hover,.text-link:hover{text-decoration:underline;text-underline-offset:.3em}
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);max-width:1600px;margin:auto;align-items:stretch;min-height:min(690px,78vh);overflow:hidden}
 .hero-copy{padding:clamp(1.5rem,3.3vw,3.5rem) clamp(1.25rem,4.5vw,5rem) clamp(2.4rem,5vw,5rem);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;z-index:1}
