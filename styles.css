@@ -72,5 +72,5 @@ nav{flex-wrap:wrap;row-gap:.5rem}.pledge .story-invitation{margin-top:1.25rem}.f
 @media(prefers-reduced-motion:reduce){.quad-monitors li{animation:none}}
 
 .quad-monitors{flex-direction:column}
-.quad-theysaid{font:700 clamp(1.1rem,2vw,1.8rem) Caveat,'Brush Script MT',cursive;color:#fff;margin:0 0 .2rem;transform:rotate(-2deg)}
-.quad-theysaid::after{content:"";display:block;height:.09em;background:var(--red);border-radius:100% 45% 60% 20%;transform:rotate(-1deg)}
+.quad-theysaid{font:700 clamp(1.3rem,2.4vw,2.1rem) Caveat,'Brush Script MT',cursive;color:var(--red);margin:0 0 .2rem;transform:rotate(-2deg)}
+
