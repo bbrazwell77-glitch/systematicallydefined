@@ -58,7 +58,9 @@ nav{flex-wrap:wrap;row-gap:.5rem}.pledge .story-invitation{margin-top:1.25rem}.f
 .quad-now{font:700 clamp(1.9rem,4vw,3.6rem)/1 Caveat,'Brush Script MT',cursive;color:var(--red);margin:0;transform:rotate(-3deg)}
 .quad-same{font-weight:700;letter-spacing:.14em;font-size:clamp(.6rem,1vw,.85rem);margin:1rem 0 0}
 .quad-same span{color:var(--red)}
-.about-photo{margin:1.5rem 0;max-width:420px}
+.about-photo{position:relative;margin:1.5rem 0;max-width:420px}
+.about-smart{position:absolute;right:4%;top:3%;padding:.15em .35em;background:rgba(247,245,240,.88);border-radius:6px;font:700 clamp(1.4rem,5vw,2rem)/1.12 Caveat,'Brush Script MT',cursive;color:#111;transform:rotate(-2deg)}
+.about-smart span{color:var(--red)}
 .about-photo img{display:block;width:100%;height:auto;border-radius:8px}
 @media(max-width:760px){.hero-visual.quad{height:auto;aspect-ratio:4/5}}
 
